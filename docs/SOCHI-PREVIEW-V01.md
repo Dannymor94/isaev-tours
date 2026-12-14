@@ -1,0 +1,9 @@
+# Sochi preview v0.1
+Status: DRAFT — not approved for deployment.
+Public repository explicitly approved by owner. Full original ZIP not imported: old venue images, videos and media permissions remain outside scope for new draft. The local preview contains the original author portrait for review only; the GitHub HTML replaces it with a decorative placeholder. No personal contacts, participant data or old media uploaded.
+
+Adapted directly from the verified V6.1 HTML. Preserved original typography, responsive rules, theme toggle, snow animation, author/program framing and inquiry dialog. Removed cabin selection, old venue, embedded old background image, obsolete prices, metadata and routes; included Sochi venue, three separate hikes and optional arboretum. Dates and tariffs labeled preliminary; old meal, child, refund and transfer terms not carried forward. No outbound messenger links in draft; copyable inquiry text only. No indexing requested via robots meta; no deployment.
+
+QA: local portrait and public-placeholder variants loaded into Chromium via set_content at 390x844 and 1440x900. All 4 combinations: inquiry opens, 3 adults reflected in message, dialog closes, light theme toggles, no horizontal overflow or page errors. Direct file/localhost navigation blocked by browser environment; actual HTTPS hosting, clipboard, persistence, real-device and outbound messenger integration not tested. Static assertions: no old location text or rates; no remote image dependencies; no video or external JS. Not a full launch QA.
+
+Remaining P0: authorized Sochi venue/route photos, confirm dates/tariff/inclusions/child terms/booking cutoff and organizer contacts, finish inquiry handoff, final mobile/desktop testing, approve deployment domain and rollback. No changes to the current Kizinka site.
