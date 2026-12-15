@@ -1,0 +1,8 @@
+# Immersive UX V0.7
+
+## UX-IMMERSIVE-01 — local V0.7
+- Full Russian copy review: removed "АВТОР / ЗИМА / 2027" and technical numbering from editorial headings; concise hero, unified CTA, no claim of booking or unconfirmed inclusions.
+- Preserved four original training stages. Replaced static timeline with four selectable cards, animated original SVG symbols, stage-specific reflection questions (editorial additions, not new confirmed training practices), progress and next/reset controls.
+- Added gentle scroll-entry animation, reading progress, photo enlargement with previous/next and keyboard navigation, opt-out for motion plus OS reduced-motion handling. Preserved original winter author portraits and venue photos.
+- Six additional photos selected from user-supplied batch, displayed in separate nature gallery; no claims about exact route/date/season. Excluded photos with visible third-party watermarks and obvious warm-weather clothing. Existing videos unchanged and user-initiated. Public reuse clearance and winter route evidence still pending.
+- Local standalone HTML + ZIP generated. All 14 displayed photos and 3 posters decoded, no blank images; all media embedded in standalone. ZIP CRC PASS (21 files). Chromium set_content targeted programmatic DOM smoke on 320/390/1440 widths: 11 assertions per width (33/33), no JS exceptions or horizontal overflow. Initial pointer-driven full test timed out; targeted test uses DOM clicks, video sources removed in browser smoke. Actual local-file navigation/video playback, pointer/keyboard full regression and real-device QA not certified. Draft not deployed; GitHub records changes, media/code package remains local.
