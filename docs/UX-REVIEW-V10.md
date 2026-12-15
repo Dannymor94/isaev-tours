@@ -1,0 +1,14 @@
+# UX review V0.10 — 2026-12-15
+Status: local preview / targeted QA PASS, not release approval.
+ 
+## Findings and changes
+- Stage controls previously showed down/up arrows despite desktop details on the right. Now right arrow on desktop, down on mobile, minus for collapse; preserves SVG and selected stage, no forced movement on ordinary selection.
+- Reflection had no next action. Four optional choices now recommend a related existing stage and provide explicit navigation to its expanded description, plus a link to continue to the venue. No reflection data transmitted or stored. Mapping and text are editorial, not psychological assessment.
+- Venue link was already target blank but styled like a primary CTA. Replaced with secondary underlined 14px link, 44px hit area.
+- Each of three planned hikes now links to a location-specific winter photo report in a new tab; no unverified imagery assigned to a named route. Sources: https://privetsochi.ru/blog/walking/69638.html (19 Feb 2017); https://www.plantarium.ru/page/landscape/id/61876.html (winter landscape); https://www.kovinov.com/kavkaz/sochi-i-krasnaja-poljana/agurskie-vodopady/ (winter section 7 Dec 2014, also other seasons). Historical reports do not establish current trail access.
+- Footer now lists supplied personal site, book, Telegram channel @aisaevpsy (identified through public channel directory), studio site, official studio Telegram/VK and social-links page https://yoga-rostov-mst.ru/taplink. Personal site, personal Telegram direct endpoint and VK destination could not be opened by web tool; exact studio VK link extracted from official studio social page, studio Telegram reached. All external HTTPS anchors target blank with noopener noreferrer. No invented personal VK account.
+- Motion control moved to header as compact accessible pause/play toggle; system reduced motion still respected. Removed redundant preview wording from footer, retained provisional terms elsewhere.
+- Additional review: booking still copy-only, commercial terms and actual organizer contact need confirmation. Do not mark ready for sales; no changes to dates/pricing or actual message sending.
+
+## QA
+Real pointer-click Chromium targeted tests at 320, 390, 1440 widths via set_content with actual images/posters as data URLs: correct responsive arrows, collapse, all four reflection recommendations and navigation, motion toggle, secondary link and external target/rel attributes, footer, venue switching, story selection without preload, booking open/close, image decoding, no horizontal overflow or page errors. PASS on all widths. Actual external browser navigation and video playback not retested; no hosted or real-device verification. ZIP CRC PASS (21 files), SHA256 49e3bfc082cd7bf00a486bb857fff3b1d3d0ce4aa33ccc34a8e1ca291fea79e3. Local HTML/ZIP only; no source/media upload or production changes.
